@@ -1,0 +1,6 @@
+fastapi[all]
+sqlalchemy
+psycopg2-binary
+pyjwt
+passlib[bcrypt]
+python-dotenv
